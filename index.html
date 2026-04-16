@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard IP</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark shadow">
+    <div class="container">
+        <span class="navbar-brand">🌐 Dashboard Conexión</span>
+        <button class="btn btn-primary" id="refreshBtn">Actualizar</button>
+    </div>
+</nav>
+
+<!-- LOADER -->
+<div id="loader" class="text-center mt-5">
+    <div class="spinner-border text-light"></div>
+    <p class="text-light">Cargando datos...</p>
+</div>
+
+<!-- CONTENIDO -->
+<div class="container mt-4 d-none" id="app">
+    <div class="row" id="data-container"></div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    <p>Desarrollado por: Tu Nombre</p>
+</footer>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
